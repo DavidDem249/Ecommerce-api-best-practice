@@ -1,0 +1,10 @@
+{
+    "Blog": true,
+    "User": true,
+    "Category": true,
+    "Order": true,
+    "Payment": true,
+    "Product": true,
+    "Auth": true,
+    "Audit": true
+}
